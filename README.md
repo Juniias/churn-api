@@ -6,3 +6,4 @@
     ruff check . && pytest -q
     docker compose up -d --build        # API :8000, Prometheus :9090
     python src/generer_trafic.py http://localhost:8000/predire 120
+ 
