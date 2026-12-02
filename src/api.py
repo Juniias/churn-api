@@ -1,4 +1,4 @@
-"""Service d'inférence du modèle de churn, instrumenté pour Prometheus."""
+"""Service d'inférence du modèle de churn, instrumenté pour Prometheus et la santé du service."""
 import json
 import os
 import time
